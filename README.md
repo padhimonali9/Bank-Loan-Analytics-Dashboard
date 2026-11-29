@@ -73,8 +73,7 @@ Bank loan records with fields such as ID, issue date, purpose, grade, home owner
 Bank-Loan-Analytics-Dashboard/
 ├── README.md
 ├── powerbi/
-│   ├── Final_Dashboard.pbix
-│   └── Dashboard_Draft.pbix
+│   ├── Final_Dashboard.pbix  
 └── docs/
     ├── Problem_Statement.pptx
     └── Bank_Loan_Dataset_Description.pdf
